@@ -93,7 +93,7 @@ Widget _replyItemLayout({
   required BuildContext context,
   required Widget content,
   int depth = -1,
-  bool needDivider = true,
+  bool needsDivider = true,
   VoidCallback? onTap,
   VoidCallback? onLongPress,
   VoidCallback? onTapLine,
@@ -117,7 +117,7 @@ Widget _replyItemLayout({
     );
   }
 
-  if (needDivider) {
+  if (needsDivider) {
     child = Column(
       mainAxisSize: MainAxisSize.min,
       children: [
@@ -405,7 +405,7 @@ class ReplyItemGrpc extends StatelessWidget {
     required this.replyItem,
     required this.replyLevel,
     this.replyReply,
-    this.needDivider = true,
+    this.needsDivider = true,
     this.enableViewDialogue = true,
     this.onReply,
     this.onDelete,
@@ -426,7 +426,7 @@ class ReplyItemGrpc extends StatelessWidget {
   final ReplyInfo replyItem;
   final int replyLevel;
   final void Function(ReplyInfo replyItem, int? rpid)? replyReply;
-  final bool needDivider;
+  final bool needsDivider;
   final bool enableViewDialogue;
   final ValueChanged<ReplyInfo>? onReply;
   final void Function(ReplyInfo replyItem, int? subIndex)? onDelete;
@@ -477,7 +477,7 @@ class ReplyItemGrpc extends StatelessWidget {
     return _replyItemLayout(
       context: context,
       depth: depth,
-      needDivider: needDivider,
+      needsDivider: needsDivider,
       onTap: () {}, // 使InkWell能点着玩
       onTapLine: toggleCollapse,
       onScrollLeft: onScrollLeft,
@@ -513,7 +513,7 @@ class ReplyItemGrpc extends StatelessWidget {
     return _replyItemLayout(
       context: context,
       depth: depth,
-      needDivider: needDivider,
+      needsDivider: needsDivider,
       onTap: replyReply == null ? null : () => replyReply!(replyItem, null),
       onLongPress: replyLevel == 0 ? null : () => _showMore(context),
       onTapLine: toggleCollapse,
@@ -793,7 +793,7 @@ class ReplyItemGrpc extends StatelessWidget {
 
     Widget? dialogBtn;
     if (replyLevel == 2 &&
-        needDivider &&
+        needsDivider &&
         enableViewDialogue &&
         replyItem.id != replyItem.dialog) {
       dialogBtn = _replyTextButton(
