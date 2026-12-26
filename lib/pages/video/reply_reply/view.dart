@@ -98,7 +98,7 @@ class VideoReplyReplyPanel extends CommonSlidePage {
             ),
           ],
         ),
-        body: ViewSafeArea(
+        body: ViewSafeArea.horizontal(
           child: VideoReplyReplyPanel(
             enableSlide: false,
             oid: oid,
@@ -302,7 +302,7 @@ class _VideoReplyReplyPanelState extends State<VideoReplyReplyPanel>
     final replyItem = ReplyItemGrpc(
       replyItem: firstFloor,
       replyLevel: 2,
-      needDivider: false,
+      needsDivider: false,
       onReply: (replyItem) => _data.onReply(replyItem, index: -1),
       upMid: widget.upMid ?? _data.upMid,
       onCheckReply: (item) => _data.onCheckReply(item, isManual: true),
