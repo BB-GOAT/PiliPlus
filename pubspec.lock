@@ -21,10 +21,10 @@ packages:
     dependency: transitive
     description:
       name: android_file_picker
-      sha256: f7f2815a7da15596137b59ab398475d03d3f85f498b505432dce09fce0a942da
+      sha256: "8c3a8639703013ff89eab7a4ab259bab1360d812987fab96c8af75b58e34d9d0"
       url: "https://pub.dev"
     source: hosted
-    version: "2.4.1"
+    version: "2.4.2"
   ansicolor:
     dependency: transitive
     description:
@@ -85,10 +85,10 @@ packages:
     dependency: transitive
     description:
       name: asn1lib
-      sha256: ee77cac69a65f809e24c902f68c0e7c733312d301b367cc698cc3aed8b6c884a
+      sha256: dd7b9aaf939deb353ca545f8439627a11f0cd6954844c35e705e29e36a36f666
       url: "https://pub.dev"
     source: hosted
-    version: "1.6.9"
+    version: "1.6.11"
   async:
     dependency: transitive
     description:
@@ -357,10 +357,10 @@ packages:
     dependency: "direct main"
     description:
       name: cookie_jar
-      sha256: "963da02c1ef64cb5ac20de948c9e5940aa351f1e34a12b1d327c83d85b7e8fff"
+      sha256: "4f1f39cee9e6c0d0727bbf035b47938a2b7f8324de3d96acb5276e5d3a32f7d1"
       url: "https://pub.dev"
     source: hosted
-    version: "4.0.9"
+    version: "4.1.0"
   cross_file:
     dependency: transitive
     description:
@@ -558,10 +558,10 @@ packages:
     dependency: transitive
     description:
       name: file_picker_platform_interface
-      sha256: "9d94eb4c82bb1cc49a986fe8c463f320c65b429c0b47caa1d3e857645babb8d4"
+      sha256: "1744bfd4f057e78c4b2e5f668411a7a0f95aa411985d1bf3b8fcbf4c2624fac9"
       url: "https://pub.dev"
     source: hosted
-    version: "4.5.0"
+    version: "4.6.0"
   file_picker_web:
     dependency: transitive
     description:
@@ -841,10 +841,10 @@ packages:
     dependency: "direct main"
     description:
       name: hive_ce
-      sha256: "82f4a67c4c0224fe2180725d6bdd7d5c938ee7ceffa762161e3b7d324cd59bb1"
+      sha256: "603673b46af7fb669838b3a0640c4e9d1c45fefdd55e10082ddf8dd1efdded3d"
       url: "https://pub.dev"
     source: hosted
-    version: "2.28.1"
+    version: "2.28.2"
   hooks:
     dependency: transitive
     description:
@@ -1171,7 +1171,7 @@ packages:
     description:
       path: media_kit
       ref: native
-      resolved-ref: "73771ec38176be2d984a3049c28177bce23b54a0"
+      resolved-ref: f0b80ac864361b1515bfdf0f03689cd6ed51b636
       url: "https://github.com/My-Responsitories/media-kit.git"
     source: git
     version: "1.1.11"
@@ -1180,7 +1180,7 @@ packages:
     description:
       path: "libs/android/media_kit_libs_android_video"
       ref: native
-      resolved-ref: "73771ec38176be2d984a3049c28177bce23b54a0"
+      resolved-ref: f0b80ac864361b1515bfdf0f03689cd6ed51b636
       url: "https://github.com/My-Responsitories/media-kit.git"
     source: git
     version: "1.3.7"
@@ -1189,7 +1189,7 @@ packages:
     description:
       path: "libs/ios/media_kit_libs_ios_video"
       ref: native
-      resolved-ref: "73771ec38176be2d984a3049c28177bce23b54a0"
+      resolved-ref: f0b80ac864361b1515bfdf0f03689cd6ed51b636
       url: "https://github.com/My-Responsitories/media-kit.git"
     source: git
     version: "1.1.4"
@@ -1214,7 +1214,7 @@ packages:
     description:
       path: "libs/universal/media_kit_libs_video"
       ref: native
-      resolved-ref: "73771ec38176be2d984a3049c28177bce23b54a0"
+      resolved-ref: f0b80ac864361b1515bfdf0f03689cd6ed51b636
       url: "https://github.com/My-Responsitories/media-kit.git"
     source: git
     version: "1.0.5"
@@ -1223,7 +1223,7 @@ packages:
     description:
       path: "libs/windows/media_kit_libs_windows_video"
       ref: native
-      resolved-ref: "73771ec38176be2d984a3049c28177bce23b54a0"
+      resolved-ref: f0b80ac864361b1515bfdf0f03689cd6ed51b636
       url: "https://github.com/My-Responsitories/media-kit.git"
     source: git
     version: "1.0.10"
@@ -1232,7 +1232,7 @@ packages:
     description:
       path: media_kit_native_event_loop
       ref: native
-      resolved-ref: "73771ec38176be2d984a3049c28177bce23b54a0"
+      resolved-ref: f0b80ac864361b1515bfdf0f03689cd6ed51b636
       url: "https://github.com/My-Responsitories/media-kit.git"
     source: git
     version: "1.0.9"
@@ -1241,7 +1241,7 @@ packages:
     description:
       path: media_kit_video
       ref: native
-      resolved-ref: d01a1ed264a5a360aeeaaa3b41aecd93a0dbb226
+      resolved-ref: "2d8ca36da5566d8e993d57ce78afe15700c12f53"
       url: "https://github.com/bggRGjQaUbCoE/media-kit.git"
     source: git
     version: "1.2.5"
@@ -1444,7 +1444,7 @@ packages:
     description:
       path: "."
       ref: main
-      resolved-ref: "8533bfc8f8a910be7c9cc98ee387bd207b088815"
+      resolved-ref: cf404c559958263020c50bf0483149d95dea75d4
       url: "https://github.com/bggRGjQaUbCoE/piliplus_share.git"
     source: git
     version: "1.0.0+1"
@@ -1934,6 +1934,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.2.1"
+  wayland_native_view:
+    dependency: transitive
+    description:
+      name: wayland_native_view
+      sha256: df500b912a2db71e60f9dce23da5efb9869ecd2ee12dae5942938aedcd57bba8
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.0.6"
   web:
     dependency: transitive
     description:
@@ -1967,22 +1975,22 @@ packages:
       url: "https://github.com/wgh136/webdav_client.git"
     source: git
     version: "1.2.2"
-  webview_all_linux:
+  webkit_webview:
     dependency: "direct main"
     description:
-      name: webview_all_linux
-      sha256: f1d7056daff5d925dd1d19ba3b908b34f2cfcdd5ea2092a27a2311a17800fca3
+      name: webkit_webview
+      sha256: d21bf951417f2611d9cf0ba323a7fdc9c84f4caacdae4a75ea8a709eba47f389
       url: "https://pub.dev"
     source: hosted
-    version: "1.5.7"
-  webview_platform_interface:
+    version: "0.2.0"
+  webkit_webview_wayland_view:
     dependency: "direct main"
     description:
-      name: webview_platform_interface
-      sha256: e1961ad5aaf2240966270dc0ab583051261744a9ec209a1ae4f607d7eaeb4526
+      name: webkit_webview_wayland_view
+      sha256: bdb4847db1732853ebbc473de8406d4f58be15412321c12839b72d70a304f9bf
       url: "https://pub.dev"
     source: hosted
-    version: "1.5.7"
+    version: "0.2.0"
   win32:
     dependency: "direct main"
     description:
@@ -2040,5 +2048,5 @@ packages:
     source: hosted
     version: "3.1.4"
 sdks:
-  dart: ">=3.14.0 <4.0.0"
+  dart: ">=3.14.2 <4.0.0"
   flutter: "3.50.4"

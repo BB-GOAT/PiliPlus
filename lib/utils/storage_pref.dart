@@ -56,8 +56,15 @@ abstract final class Pref {
   static UserInfoData? get userInfoCache =>
       GStorage.userInfo.get('userInfoCache');
 
-  static double get dynamicDetailRatioV2 =>
-      _setting.get(SettingBoxKey.dynamicDetailRatioV2, defaultValue: 0.6);
+  static const double kDynDetailRatio = 0.6;
+
+  static double get dynamicDetailRatioV2 => _setting.get(
+    SettingBoxKey.dynamicDetailRatioV2,
+    defaultValue: kDynDetailRatio,
+  );
+
+  static set dynamicDetailRatioV2(double value) =>
+      _setting.put(SettingBoxKey.dynamicDetailRatioV2, value);
 
   static Set<int> get blackMids =>
       _localCache.get(LocalCacheKey.blackMids, defaultValue: <int>{});
@@ -242,6 +249,22 @@ abstract final class Pref {
     SettingBoxKey.defaultAudioQaCellular,
     defaultValue: AudioQuality.k192.code,
   );
+
+  static int get downloadVideoQa => _setting.get(
+    SettingBoxKey.downloadVideoQa,
+    defaultValue: defaultVideoQa,
+  );
+
+  static set downloadVideoQa(VideoQuality quality) =>
+      _setting.put(SettingBoxKey.downloadVideoQa, quality.code);
+
+  static int get downloadAudioQa => _setting.get(
+    SettingBoxKey.downloadAudioQa,
+    defaultValue: defaultAudioQa,
+  );
+
+  static set downloadAudioQa(AudioQuality quality) =>
+      _setting.put(SettingBoxKey.downloadAudioQa, quality.code);
 
   static List<VideoDecodeFormatType> get preferCodecs {
     final codecs = _setting.get(SettingBoxKey.preferCodecs);
